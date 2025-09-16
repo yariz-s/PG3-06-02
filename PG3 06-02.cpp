@@ -9,7 +9,7 @@ int main() {
 
     // コピーにかかる時間を計測
     auto start_copy = std::chrono::high_resolution_clock::now();
-    std::string b = a;  // ← コピー
+    std::string b = a;  // コピー
     auto end_copy = std::chrono::high_resolution_clock::now(); // 現在時刻
     auto copy_duration = std::chrono::duration_cast<std::chrono::microseconds>(end_copy - start_copy).count();
 
